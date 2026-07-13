@@ -7,7 +7,7 @@ Currently working through Harvard's CS50.
 ## Progress
 
 - [x] Week 0 Scratch
-- [ ] Week 1 C
+- [x] Week 1 C
 - [ ] Week 2 Arrays
 - [ ] Week 3 Algorithms
 
